@@ -1,0 +1,25 @@
+# Temporäre Dateien und Editor-Artefakte
+*.tmp
+*.swp
+*.swo
+*~
+.cache/
+
+# Entwicklungsumgebung
+.idea/
+.vscode/
+
+# Log-Dateien
+*.log
+logs/
+
+# Installierte Abhängigkeiten
+node_modules/
+
+# Generierte Build-Ausgaben
+dist/
+
+# Lokale Umgebungsvariablen und Geheimnisse
+.env
+.env.*
+!.env.example
